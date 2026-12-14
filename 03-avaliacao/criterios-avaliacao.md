@@ -24,4 +24,4 @@ Escala ordinal: 0 = não atende; 1 = atende pouco; 2 = atende parcialmente; 3 = 
 | A12 | Adequação à complexidade | Proporcionalidade da solução |
 | A13 | Compatibilidade com NW 7.4 SP11 | Recursos disponíveis na release |
 
-A avaliação foi realizada pelo autor, sem segundo avaliador independente. As pontuações individuais devem ser confrontadas com a versão final do TCC antes de publicação como matriz definitiva.
+A avaliação foi realizada pelo autor, sem segundo avaliador independente. 
