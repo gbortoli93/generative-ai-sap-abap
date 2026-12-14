@@ -1,10 +1,3 @@
-# Prompts utilizados no experimento
+# Prompts
 
-Esta pasta contém o prompt-base e os oito prompts específicos
-utilizados no estudo comparativo de modelos de linguagem
-aplicados ao desenvolvimento SAP ABAP.
-
-O mesmo conjunto de instruções foi submetido aos três modelos,
-preservando os requisitos originais de cada cenário.
-
-Os prompts foram utilizados em junho de 2026.
+Transcrições dos textos de cenário e do prompt-base presentes na versão do TCC disponível no histórico. **Antes da publicação, confira a literalidade com os PDFs originais das conversas.**
