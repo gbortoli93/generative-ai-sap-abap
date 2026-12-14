@@ -82,7 +82,6 @@ Essas pontuações descrevem **as 24 respostas observadas**, e não estimativas 
 03-avaliacao/
     matriz-avaliacao.xlsx
     criterios-avaliacao.md
-    resultados-consolidados.xlsx
 04-documentacao/
     protocolo-experimental.md
     descricao-cenarios.md
