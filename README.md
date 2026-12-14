@@ -97,7 +97,7 @@ Essas pontuações descrevem **as 24 respostas observadas**, e não estimativas 
 3. Consulte as notas A1–A13 e justificativas em `03-avaliacao/`.
 4. Compare os totais com as tabelas do TCC.
 
-As respostas originais devem permanecer **inalteradas**. Não foram arquivados comprovantes da validação no SAP; por isso, o repositório se limita aos materiais efetivamente preservados.
+As respostas originais permanecem **inalteradas**. Não foram arquivados comprovantes da validação no SAP; por isso, o repositório se limita aos materiais efetivamente preservados.
 
 ## Limitações e interpretação
 
@@ -113,12 +113,8 @@ O repositório oferece **rastreabilidade entre prompts, respostas originais e av
 
 ## Privacidade e uso dos materiais
 
-Os cenários foram concebidos para fins acadêmicos e não devem conter dados reais de clientes. Antes de publicar PDFs ou outros arquivos, devem ser removidos nomes de clientes, usuários, SIDs, servidores, credenciais, informações internas e quaisquer outros dados sensíveis.
-
-**Licença:** a licença de reutilização dos materiais ainda será definida. Até sua publicação, não se deve presumir que PDFs, respostas geradas por plataformas de terceiros e outros conteúdos estejam cobertos por uma licença aberta única.
+Os cenários foram concebidos para fins acadêmicos e não contém dados reais de clientes.
 
 ## Referência acadêmica
 
 **BORTOLI, Gabriel Carvalho.** *Uso da inteligência artificial generativa como apoio ao desenvolvimento ABAP em projetos ERP SAP: uma avaliação comparativa em cenários de complexidade crescente*. Trabalho de Conclusão de Curso, Bacharelado em Sistemas de Informação, Universidade Federal Fluminense, 2026.
-
-> Após a publicação definitiva do TCC, acrescentar o endereço permanente do documento e, se disponível, a referência institucional para citação.
