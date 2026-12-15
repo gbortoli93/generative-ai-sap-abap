@@ -7,4 +7,4 @@ aplicados ao desenvolvimento SAP ABAP.
 O mesmo conjunto de instruções foi submetido aos três modelos,
 preservando os requisitos originais de cada cenário.
 
-Os prompts foram utilizados entre 21 e 27 de junho de 2026.
+Os prompts foram utilizados em junho de 2026.
